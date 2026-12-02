@@ -1,2 +1,5 @@
 /.quarto/
 **/*.quarto_ipynb
+
+# Ignore Houston blackout datasets
+/posts/eds223_blog/blackout_data_folder/
